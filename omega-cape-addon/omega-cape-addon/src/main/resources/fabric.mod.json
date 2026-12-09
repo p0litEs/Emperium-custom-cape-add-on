@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "omegacape",
+  "version": "${version}",
+  "name": "Omega Cape",
+  "description": "Meteor addon: pick a custom cape that other addon users can see.",
+  "authors": ["You"],
+  "environment": "client",
+  "icon": "assets/omegacape/icon.png",
+  "entrypoints": { "meteor": ["com.omegacape.OmegaCapeAddon"] },
+  "mixins": ["omegacape.mixins.json"],
+  "custom": { "meteor-client:color": "158,16,32" },
+  "depends": { "meteor-client": "*", "minecraft": "1.21.11" }
+}
